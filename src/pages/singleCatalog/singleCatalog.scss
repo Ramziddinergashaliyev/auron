@@ -1,0 +1,203 @@
+$black: #0b0b0c;
+$red: #e5301e;
+$ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+.sc {
+    min-height: 100vh;
+    padding: 126px 0px 96px;
+    color: $black;
+    background: #fff;
+
+    &__head {
+        position: relative;
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+
+        &::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -1px;
+            width: 120px;
+            height: 3px;
+            background: $red;
+            transform-origin: left;
+            animation: sc-bar 0.8s $ease both;
+        }
+    }
+
+    &__back {
+        display: inline-block;
+        margin-bottom: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        color: #777;
+        text-decoration: none;
+        transition: color 0.3s, transform 0.4s $ease;
+
+        &:hover {
+            color: $red;
+            transform: translateX(-4px);
+        }
+    }
+
+    &__title {
+        margin: 0;
+        font-size: 26px;
+        line-height: 1.15;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+        animation: sc-up 0.7s $ease both;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+}
+
+.sc-card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px 14px;
+    border-radius: 20px;
+    background: #fff;
+    border: 1px solid #ececec;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    transition: transform 0.5s $ease, box-shadow 0.5s $ease, border-color 0.4s;
+    animation: sc-up 0.8s $ease both;
+    animation-delay: calc(var(--i, 0) * 80ms + 150ms);
+
+    &__media {
+        aspect-ratio: 1 / 1;
+        border-radius: 14px;
+        overflow: hidden;
+        background: radial-gradient(circle at 50% 40%, #fff 0%, #f1f1f1 100%);
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            padding: 10px;
+            object-fit: contain;
+            transition: transform 0.8s $ease;
+        }
+    }
+
+    &__name {
+        flex: 1;
+        margin: 16px 6px 14px;
+        font-size: 17px;
+        line-height: 1.25;
+        font-weight: 500;
+        text-align: center;
+    }
+
+    &__btn {
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 13px 18px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 800;
+        color: #fff;
+        text-decoration: none;
+        background: $black;
+        z-index: 0;
+
+        // qizil rang chapdan to'ladi
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: $red;
+            transform: translateX(-101%);
+            transition: transform 0.5s $ease;
+            z-index: -1;
+        }
+
+        svg {
+            transition: transform 0.4s $ease;
+        }
+
+        &:hover::before {
+            transform: none;
+        }
+
+        &:hover svg {
+            transform: translateX(5px);
+        }
+    }
+
+    &:hover {
+        transform: translateY(-8px);
+        border-color: transparent;
+        box-shadow: 0 22px 40px rgba(0, 0, 0, 0.14);
+
+        .sc-card__media img {
+            transform: scale(1.08);
+        }
+    }
+}
+
+@keyframes sc-up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes sc-bar {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+@media (max-width: 1100px) {
+    .sc__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .sc__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sc {
+        padding: 36px 16px 64px;
+
+        &__grid {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sc *,
+    .sc *::before,
+    .sc *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

@@ -6,6 +6,7 @@ import Quality from "../pages/quality/Quality";
 import Sustainability from "../pages/sustainability/Sustainability";
 import Technology from "../pages/technology/Technology";
 import About from "../pages/about/About";
+import SingleCatalog from "../pages/singleCatalog/SingleCatalog";
 
 export const router = createBrowserRouter([
     {
@@ -35,6 +36,10 @@ export const router = createBrowserRouter([
             {
                 path: "/about",
                 element: <About />
+            },
+            {
+                path: "/categories/:id",
+                element: <SingleCatalog />
             }
         ]
     }

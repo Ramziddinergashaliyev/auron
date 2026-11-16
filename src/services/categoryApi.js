@@ -3,7 +3,6 @@ import { api } from "./api";
 
 export const categoryApi = api.injectEndpoints({
     endpoints: (build) => ({
-
         getCategories: build.query({
             query: (params) => ({
                 url: API.CATEGORIES,

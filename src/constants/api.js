@@ -1,7 +1,7 @@
 export const API = {
-    BASE_URL: "https://backend.winnerlub.uz/api/",
+    BASE_URL: "https://backend.auronlub.com/",
 
-    CONTACT: "/contact",
-    PRODUCTS: "/products",
-    CATEGORIES: "/categories",
+    CONTACT: "contact",
+    PRODUCTS: "products",
+    CATEGORIES: "categories",
 };

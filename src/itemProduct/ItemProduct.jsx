@@ -56,7 +56,7 @@ const ItemProduct = () => {
                         </h2>
                     </div>
 
-                    <div className="products__side">
+                    {/* <div className="products__side">
                         <a
                             href={pdf}
                             className="products__download"
@@ -72,7 +72,7 @@ const ItemProduct = () => {
                                 <small>PDF</small>
                             </span>
                         </a>
-                    </div>
+                    </div> */}
                 </div>
 
                 <div className="products__grid">

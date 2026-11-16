@@ -7,6 +7,7 @@ import CategorySection from '../../components/categorySection/CategorySection'
 import OilSelectorSection from '../../components/oilSelectorSection/OilSelectorSection'
 import TechSection from '../../components/techSection/TechSection'
 import ItemProduct from '../../itemProduct/ItemProduct'
+import CatalogCard from '../../components/catalogCard/CatalogCard'
 
 const Home = () => {
     return (
@@ -15,6 +16,7 @@ const Home = () => {
             <CategorySection />
             <OilSelectorSection />
             <FeaturesSection />
+            <CatalogCard />
             <TechSection />
             <ItemProduct />
         </div>
