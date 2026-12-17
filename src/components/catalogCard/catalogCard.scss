@@ -1,310 +1,3 @@
-// $black: #0b0b0c;
-// $red: #e5301e;
-// $red-dark: #b81f10;
-// $ease: cubic-bezier(0.22, 1, 0.36, 1);
-
-// .catalog {
-//     padding: 30px 0px;
-
-//     &__head {
-//         width: fit-content;
-//         max-width: 100%;
-//         margin-bottom: 48px;
-//         padding: 18px 0;
-//         position: relative;
-
-//         &::before,
-//         &::after {
-//             content: '';
-//             position: absolute;
-//             left: 0;
-//             height: 5px;
-//             width: 100%;
-//             background: linear-gradient(90deg, $red 0 70%, transparent);
-//             transform-origin: left;
-//             animation: cat-bar-in 0.9s $ease both;
-//         }
-
-//         &::before {
-//             top: 0;
-//         }
-
-//         &::after {
-//             bottom: 0;
-//             animation-delay: 0.15s;
-//         }
-//     }
-
-//     &__title {
-//         margin: 0;
-//         padding: 14px 40px 8px 0;
-//         font-size: clamp(40px, 6vw, 76px);
-//         line-height: 1;
-//         font-weight: 900;
-//         letter-spacing: 0.04em;
-//         text-transform: uppercase;
-//         color: #fff;
-//     }
-
-//     &__sub {
-//         margin: 0;
-//         padding: 6px 0 14px;
-//         max-width: 24ch;
-//         font-size: clamp(16px, 1.6vw, 20px);
-//         line-height: 1.35;
-//         font-weight: 700;
-//         color: #fff;
-//     }
-
-//     &__error {
-//         padding: 16px 20px;
-//         border-radius: 14px;
-//         background: #fff;
-//         border-left: 5px solid $red;
-//     }
-
-//     &__grid {
-//         display: grid;
-//         grid-template-columns: repeat(3, 1fr);
-//         gap: 24px;
-//         align-items: start; // kartalar bir-biriga qarab cho'zilmaydi
-//     }
-// }
-
-// .cat-card {
-//     position: relative;
-//     display: flex;
-//     flex-direction: column;
-//     height: auto;
-//     min-height: 0;
-//     padding: 0px 10px 10px;
-//     overflow: hidden;
-//     border-radius: 22px;
-//     background: #fff;
-//     color: $black;
-//     text-decoration: none;
-//     box-shadow: 0 8px 26px rgba(0, 0, 0, 0.09);
-//     transition: transform 0.5s $ease, box-shadow 0.5s $ease;
-//     animation: cat-card-in 0.8s $ease both;
-//     animation-delay: calc(var(--i, 0) * 90ms + 200ms);
-
-//     &__media {
-//         position: relative;
-//         overflow: hidden;
-//         border-radius: 14px;
-//         aspect-ratio: 3 / 2;
-
-//         img {
-//             display: block;
-//             width: 100%;
-//             height: 100%;
-//             object-fit: contain;
-//             transition: transform 0.9s $ease;
-//         }
-
-//         &::after {
-//             content: '';
-//             position: absolute;
-//             top: 0;
-//             bottom: 0;
-//             left: -60%;
-//             width: 40%;
-//             transform: skewX(-22deg);
-//             background: linear-gradient(90deg,
-//                     transparent,
-//                     rgba(229, 48, 30, 0.3) 45%,
-//                     rgba(255, 255, 255, 0.55) 55%,
-//                     transparent);
-//             pointer-events: none;
-//         }
-//     }
-
-//     &__count {
-//         position: absolute;
-//         top: 10px;
-//         left: 10px;
-//         padding: 6px 12px;
-//         border-radius: 999px;
-//         font-size: 12px;
-//         font-weight: 700;
-//         color: #fff;
-//         background: $red;
-//         box-shadow: 0 6px 14px rgba(229, 48, 30, 0.3);
-//         transition: background 0.4s;
-//     }
-
-//     &__body {
-//         display: flex;
-//         align-items: center;
-//         justify-content: space-between;
-//         gap: 12px;
-//         padding: 8px 6px 8px;
-//     }
-
-//     &__name {
-//         margin: 0;
-//         font-size: 16px;
-//         line-height: 1.25;
-//         font-weight: 600;
-//         letter-spacing: -0.01em;
-//         display: -webkit-box;
-//         -webkit-line-clamp: 2;
-//         -webkit-box-orient: vertical;
-//         overflow: hidden;
-//     }
-
-//     &__arrow {
-//         flex: none;
-//         width: 40px;
-//         height: 40px;
-//         display: grid;
-//         place-items: center;
-//         border-radius: 50%;
-//         color: #fff;
-//         background: $black;
-//         transition: transform 0.5s $ease, background 0.4s;
-//     }
-
-//     // Pastdagi qizil chiziq hoverda chapdan o'ngga cho'ziladi
-//     &__line {
-//         position: absolute;
-//         left: 0;
-//         bottom: 0;
-//         height: 4px;
-//         width: 100%;
-//         background: $red;
-//         transform: scaleX(0);
-//         transform-origin: left;
-//         transition: transform 0.6s $ease;
-//     }
-
-//     &:hover,
-//     &:focus-visible {
-//         transform: translateY(-6px);
-//         box-shadow: 0 22px 40px rgba(0, 0, 0, 0.16);
-
-//         .cat-card__media::after {
-//             animation: cat-sweep 0.9s $ease;
-//         }
-
-//         .cat-card__count {
-//             background: $black;
-//         }
-
-//         .cat-card__arrow {
-//             background: $red;
-//             transform: rotate(-45deg);
-//         }
-
-//         .cat-card__line {
-//             transform: scaleX(1);
-//         }
-//     }
-
-//     &:focus-visible {
-//         outline: 3px solid $red;
-//         outline-offset: 3px;
-//     }
-
-//     &:active {
-//         transform: translateY(-2px) scale(0.99);
-//     }
-
-//     &--skeleton {
-//         height: 260px;
-//         padding: 0;
-//         background: linear-gradient(100deg, #e9e9e9 30%, #f6f6f6 50%, #e9e9e9 70%);
-//         background-size: 200% 100%;
-//         animation: cat-shimmer 1.4s linear infinite;
-//         box-shadow: none;
-//     }
-// }
-
-// @keyframes cat-card-in {
-//     from {
-//         opacity: 0;
-//         transform: translateY(40px) scale(0.97);
-//     }
-
-//     to {
-//         opacity: 1;
-//         transform: none;
-//     }
-// }
-
-// @keyframes cat-bar-in {
-//     from {
-//         transform: scaleX(0);
-//     }
-
-//     to {
-//         transform: scaleX(1);
-//     }
-// }
-
-// @keyframes cat-sweep {
-//     from {
-//         left: -60%;
-//     }
-
-//     to {
-//         left: 130%;
-//     }
-// }
-
-// @keyframes cat-shimmer {
-//     to {
-//         background-position: -200% 0;
-//     }
-// }
-
-// // Planshet
-// @media (max-width: 960px) {
-//     .catalog {
-//         background:
-//             linear-gradient(180deg, $black 0 260px, $red 260px 266px, transparent 266px),
-//             repeating-linear-gradient(165deg, #ededed 0 1px, #f7f7f7 1px 9px);
-
-//         &__grid {
-//             grid-template-columns: repeat(2, 1fr);
-//         }
-//     }
-// }
-
-// // Telefon
-// @media (max-width: 600px) {
-//     .catalog {
-//         padding: 56px 16px 72px;
-
-//         &__head {
-//             margin-bottom: 36px;
-//         }
-
-//         &__grid {
-//             grid-template-columns: 1fr;
-//             gap: 16px;
-//         }
-//     }
-
-//     .cat-card {
-//         border-radius: 20px;
-
-//         &__media {
-//             aspect-ratio: 16 / 11;
-//         }
-//     }
-// }
-
-// @media (prefers-reduced-motion: reduce) {
-
-//     .catalog *,
-//     .catalog *::before,
-//     .catalog *::after {
-//         animation: none !important;
-//         transition: none !important;
-//     }
-// }
-
 $black: #0b0b0c;
 $red: #e5301e;
 $red-dark: #b81f10;
@@ -313,7 +6,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
 .catalog {
     padding: 30px 0px;
 
-    // Sarlavha + tugma bir qatorda
     &__top {
         display: flex;
         align-items: center;
@@ -345,7 +37,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
         color: #555;
     }
 
-    // Katalogni yuklab olish tugmasi
     &__btn {
         display: inline-flex;
         align-items: center;
@@ -405,7 +96,7 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 24px;
-        align-items: start; // kartalar bir-biriga qarab cho'zilmaydi
+        align-items: start;
     }
 }
 
@@ -489,7 +180,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
         transition: transform 0.5s $ease, background 0.4s;
     }
 
-    // Pastdagi qizil chiziq hoverda chapdan o'ngga cho'ziladi
     &__line {
         position: absolute;
         left: 0;
@@ -568,7 +258,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 }
 
-// Planshet
 @media (max-width: 960px) {
     .catalog {
         &__grid {
@@ -577,7 +266,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 }
 
-// Telefon
 @media (max-width: 600px) {
     .catalog {
         padding: 40px 16px 56px;
