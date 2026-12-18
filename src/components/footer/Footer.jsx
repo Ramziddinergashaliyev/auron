@@ -3,17 +3,17 @@ import "./footer.scss"
 
 const NAV = [
     { label: "Home", href: "/" },
-    { label: "Products", href: "/products" },
+    { label: "Technology", href: "/technology" },
     { label: "About us", href: "/about" },
-    { label: "News", href: "/news" },
+    { label: "Sustainability", href: "/sustainability" },
     { label: "Contact", href: "/contact" },
 ]
 
 const PRODUCTS = [
-    { label: "Motor oils", href: "/products" },
-    { label: "Transmission oils", href: "/products" },
-    { label: "Technical fluids", href: "/products" },
-    { label: "Antifreeze", href: "/products" },
+    { label: "Motor oils", href: "/categories/1" },
+    { label: "Transmission oils", href: "/categories/3" },
+    { label: "Hydraulic oils", href: "/categories/4" },
+    { label: "Antifreeze", href: "/categories/5" },
 ]
 
 const Footer = () => {

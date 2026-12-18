@@ -1,6 +1,9 @@
 import React from 'react'
 import img from "../assets/images/item.png"
-import img1 from "../assets/images/product/dex3.png"
+import img1 from "../assets/images/item/one.png"
+import img2 from "../assets/images/item/two.png"
+import img3 from "../assets/images/item/three.png"
+import img4 from "../assets/images/item/four.png"
 import pdf from "../assets/pdf/Auron_Catalog_2026_EN.pdf"
 import "./itemProduct.scss"
 
@@ -9,23 +12,29 @@ const products = [
         id: 1,
         label: "Passenger Cars",
         title: ["Engine Oils"],
-        text: "Maximum performance and engine protection for every drive.",
-        featured: true,
+        link: "/singleProduct/8",
+        img: img1
     },
     {
         id: 2,
         label: "Commercial Vehicles",
         title: ["Heavy Duty", "Engine Oils"],
+        link: "/singleProduct/10",
+        img: img2
     },
     {
         id: 3,
         label: "Transmission",
         title: ["Transmission", "Fluids"],
+        link: "/singleProduct/11",
+        img: img3
     },
     {
         id: 4,
         label: "Other Products",
         title: ["Specialty", "Lubricants"],
+        link: "/singleProduct/9",
+        img: img4
     },
 ]
 
@@ -55,31 +64,13 @@ const ItemProduct = () => {
                             for a cleaner, stronger tomorrow
                         </h2>
                     </div>
-
-                    {/* <div className="products__side">
-                        <a
-                            href={pdf}
-                            className="products__download"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            download
-                        >
-                            <span className="products__downloadIcon">
-                                <DownloadIcon />
-                            </span>
-                            <span className="products__downloadText">
-                                Download Catalog
-                                <small>PDF</small>
-                            </span>
-                        </a>
-                    </div> */}
                 </div>
 
                 <div className="products__grid">
                     {products.map((item) => (
                         <a
                             key={item.id}
-                            href="#product"
+                            href={item?.link}
                             className={`card ${item.featured ? "card--featured" : ""}`}
                         >
                             <div className="card__body">
@@ -95,7 +86,7 @@ const ItemProduct = () => {
                                 </span>
                             </div>
 
-                            <img className="card__img" src={img1} alt={item.title.join(" ")} />
+                            <img className="card__img" src={item?.img} alt={item.title.join(" ")} />
                         </a>
                     ))}
                 </div>

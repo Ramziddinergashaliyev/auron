@@ -38,7 +38,7 @@ export default function Header() {
 
                     <button
                         className="header__lang"
-                        onClick={() => setLang(lang === "EN" ? "UZ" : "EN")}
+                        onClick={() => setLang("EN")}
                     >
                         {lang}
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

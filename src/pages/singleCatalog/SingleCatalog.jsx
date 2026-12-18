@@ -3,7 +3,6 @@ import { Link, useParams } from 'react-router-dom'
 import './singleCatalog.scss'
 import { useGetCategoriesByIdQuery } from '../../services/categoryApi'
 
-// Tilni o'zingizdagi i18n bilan almashtiring (masalan: i18n.language)
 const LANG = 'ru'
 
 const SingleCatalog = () => {
@@ -14,7 +13,6 @@ const SingleCatalog = () => {
         <section className="sc container">
             <div className="sc__inner">
                 <header className="sc__head">
-                    <Link to="/catalog" className="sc__back">← Каталог</Link>
                     <h1 className="sc__title">{data?.title?.[LANG]}</h1>
                 </header>
 
@@ -28,7 +26,7 @@ const SingleCatalog = () => {
                             <h3 className="sc-card__name">{p.name?.[LANG]}</h3>
 
                             {/* Yo'lni o'zingizdagi product sahifasiga moslang */}
-                            <Link to={`/product/${p.id}`} className="sc-card__btn">
+                            <Link to={`/singleProduct/${p.id}`} className="sc-card__btn">
                                 <span>Details</span>
                                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                                     <path d="M5 12h14M13 6l6 6-6 6" />
