@@ -8,6 +8,7 @@ import Technology from "../pages/technology/Technology";
 import About from "../pages/about/About";
 import SingleCatalog from "../pages/singleCatalog/SingleCatalog";
 import SingleProduct from "../pages/singleProduct/SingleProduct";
+import Catalog from "../pages/catalog/Catalog";
 
 export const router = createBrowserRouter([
     {
@@ -45,6 +46,10 @@ export const router = createBrowserRouter([
             {
                 path: "/singleProduct/:id",
                 element: <SingleProduct />
+            },
+            {
+                path: "/product",
+                element: <Catalog />
             }
         ]
     }

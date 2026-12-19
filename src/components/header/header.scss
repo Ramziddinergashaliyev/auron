@@ -101,3 +101,35 @@ $header-h: 90px;
         }
     }
 }
+
+.header__lang-wrap {
+    position: relative;
+}
+
+.header__lang-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 8px;
+    padding: 6px 0;
+    list-style: none;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    min-width: 70px;
+    z-index: 10;
+
+    button {
+        width: 100%;
+        padding: 8px 16px;
+        background: none;
+        border: none;
+        text-align: left;
+        cursor: pointer;
+        color: #111;
+
+        &:hover {
+            background: #f3f3f3;
+        }
+    }
+}
