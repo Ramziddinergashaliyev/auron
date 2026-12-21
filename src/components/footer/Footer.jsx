@@ -68,7 +68,7 @@ const Footer = () => {
                                         <circle cx="12" cy="9.5" r="2.5" />
                                     </svg>
                                 </span>
-                                <span>Mukimi Street 2, Yakkasaray District, Tashkent</span>
+                                <span>2 Zanjirbog Street, Yakkasaray District, Tashkent 100031, Republic of Uzbekistan</span>
                             </li>
                             <li>
                                 <span className="footer__ico" aria-hidden="true">
@@ -77,8 +77,7 @@ const Footer = () => {
                                     </svg>
                                 </span>
                                 <span className="footer__phones">
-                                    <a href="tel:+998712814930">+998 71 281 49 30</a>
-                                    <a href="tel:+998712032031">+998 71 203 20 31</a>
+                                    <a href="tel:+998 97 712 03 39">+998 97 712 03 39</a>
                                 </span>
                             </li>
                             <li>

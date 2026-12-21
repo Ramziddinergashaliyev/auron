@@ -249,7 +249,7 @@ const Contact = () => {
                             </span>
                             <div>
                                 <span className="contact__label">Address</span>
-                                <p>Mukimi Street 2, Yakkasaray District, Tashkent</p>
+                                <p>2 Zanjirbog Street, Yakkasaray District, Tashkent 100031, Republic of Uzbekistan</p>
                             </div>
                         </li>
 
@@ -262,8 +262,7 @@ const Contact = () => {
                             <div>
                                 <span className="contact__label">Phone</span>
                                 <p>
-                                    <a href="tel:+998712814930">+998 71 281 49 30</a>
-                                    <a href="tel:+998712032031">+998 71 203 20 31</a>
+                                    <a href="tel:+998 97 712 03 39">+998 97 712 03 39</a>
                                 </p>
                             </div>
                         </li>
