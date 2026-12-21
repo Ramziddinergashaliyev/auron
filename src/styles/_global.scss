@@ -8,6 +8,13 @@
     text-decoration: none;
 }
 
+img {
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    user-select: none;
+    pointer-events: none;
+}
+
 .container {
     width: 90%;
     max-width: 1440px;
