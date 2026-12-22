@@ -36,7 +36,7 @@ const slides = [
         lineBottom: "",
         accent: "INNOVATION",
         text: "Modern formulas that reduce wear, save fuel and keep the world moving.",
-        image: img3,
+        image: img4,
     },
 ]
 
