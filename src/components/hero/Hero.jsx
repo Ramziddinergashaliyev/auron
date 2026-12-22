@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react"
 import img1 from "../../assets/images/hero.webp"
-import img2 from "../../assets/images/hero2.webp"
-import img3 from "../../assets/images/hero3.webp"
+import img2 from "../../assets/images/hero1.webp"
+import img3 from "../../assets/images/hero2.webp"
+import img4 from "../../assets/images/hero3.webp"
 import "./hero.scss"
 
 const slides = [
@@ -23,6 +24,14 @@ const slides = [
     },
     {
         id: 3,
+        lineTop: "DRIVEN BY",
+        lineBottom: "",
+        accent: "INNOVATION",
+        text: "Modern formulas that reduce wear, save fuel and keep the world moving.",
+        image: img3,
+    },
+    {
+        id: 4,
         lineTop: "DRIVEN BY",
         lineBottom: "",
         accent: "INNOVATION",
