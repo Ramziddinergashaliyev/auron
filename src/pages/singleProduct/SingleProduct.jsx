@@ -136,7 +136,7 @@ const SingleProduct = () => {
     const { data, isLoading, isError, refetch } = useGetProductByIdQuery(id)
     const [active, setActive] = useState(0)
 
-    const lang = 'ru' // inglizcha uchun 'en'
+    const lang = 'ru'
     const t = TEXT[lang]
     const tr = (value) => (value && typeof value === 'object' && !Array.isArray(value) ? value[lang] || value.en : value)
     const format = (value) => (value && lang === 'ru' ? value.replaceAll('.', ',') : value)
@@ -155,7 +155,6 @@ const SingleProduct = () => {
         )
     }
 
-    // data[key] = ['min – max', sinov usuli]
     const specs = SPECS.map((spec) => {
         const [range] = [].concat(data[spec.key] ?? [])
         const [min, max] = String(range ?? '').split(/\s*[–—]\s*|\s+-\s+/)
