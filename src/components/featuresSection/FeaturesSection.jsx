@@ -78,7 +78,6 @@ const FeaturesSection = () => {
                 </a>
             </div>
 
-            {/* ---------- right ---------- */}
             <div className="features__right">
                 {features.map((f, i) => (
                     <div

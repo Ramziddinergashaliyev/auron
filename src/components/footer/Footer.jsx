@@ -1,4 +1,5 @@
 import React from "react"
+import logo from "../../assets/icons/logo.webp"
 import "./footer.scss"
 
 const NAV = [
@@ -27,7 +28,7 @@ const Footer = () => {
                 <div className="footer__top">
                     <div className="footer__brand">
                         <a href="/" className="footer__logo" aria-label="Auron">
-                            auron
+                            <img style={{ width: "140px" }} src={logo} alt="" />
                         </a>
                         <p className="footer__about">
                             Advanced lubricants and technical fluids for modern engines

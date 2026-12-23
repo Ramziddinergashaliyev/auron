@@ -73,7 +73,6 @@ const Hero = () => {
             <div className="hero__overlay" />
 
             <div className="container hero__wrap">
-                {/* key={slide.id} -> slayd almashganda animatsiya qayta ishlaydi */}
                 <div className="hero__inner" key={slide.id}>
                     <h1 className="hero__title">
                         <span className="hero__line">

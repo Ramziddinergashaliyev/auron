@@ -134,7 +134,6 @@ $navy: #040b24;
         }
     }
 
-    /* ---------- right panel (to'liq balandlik, qiyshiq chet) ---------- */
     &__right {
         position: absolute;
         top: 0;
@@ -149,7 +148,6 @@ $navy: #040b24;
         padding: 0 5% 0 clamp(60px, 6vw, 90px);
         animation: panelIn 1s cubic-bezier(0.22, 1, 0.36, 1) 0.4s backwards;
 
-        // ko'k yorug' chet
         &::before {
             content: "";
             position: absolute;
@@ -159,7 +157,6 @@ $navy: #040b24;
             clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
         }
 
-        // to'q panel
         &::after {
             content: "";
             position: absolute;
@@ -246,7 +243,6 @@ $navy: #040b24;
     }
 }
 
-/* ---------- keyframes ---------- */
 @keyframes slideLeft {
     from {
         opacity: 0;
@@ -322,6 +318,7 @@ $navy: #040b24;
             width: 100%;
             padding: 0 6% 40px;
         }
+
 
         &__right {
             position: relative;

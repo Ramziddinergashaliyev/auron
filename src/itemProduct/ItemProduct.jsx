@@ -1,38 +1,38 @@
 import React from 'react'
 import img from "../assets/images/item.png"
-import img1 from "../assets/images/item/one.png"
-import img2 from "../assets/images/item/two.png"
-import img3 from "../assets/images/item/three.png"
-import img4 from "../assets/images/item/four.png"
+import img1 from "../assets/images/item/one.webp"
+import img2 from "../assets/images/item/two.webp"
+import img3 from "../assets/images/item/three.webp"
+import img4 from "../assets/images/item/four.webp"
 import pdf from "../assets/pdf/Auron_Catalog_2026_EN.pdf"
 import "./itemProduct.scss"
 
 const products = [
     {
         id: 1,
-        label: "Passenger Cars",
-        title: ["Engine Oils"],
+        label: "FULLY SYNTHETIC",
+        title: [""],
         link: "/singleProduct/8",
         img: img1
     },
     {
         id: 2,
-        label: "Commercial Vehicles",
-        title: ["Heavy Duty", "Engine Oils"],
+        label: "FULLY SYNTHETIC",
+        title: [""],
         link: "/singleProduct/10",
         img: img2
     },
     {
         id: 3,
-        label: "Transmission",
-        title: ["Transmission", "Fluids"],
+        label: "SEMI-SYNTHETIC",
+        title: [""],
         link: "/singleProduct/11",
         img: img3
     },
     {
         id: 4,
-        label: "Other Products",
-        title: ["Specialty", "Lubricants"],
+        label: "MINERAL",
+        title: [""],
         link: "/singleProduct/9",
         img: img4
     },

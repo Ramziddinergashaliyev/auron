@@ -28,7 +28,6 @@
     background: #020a2b;
 }
 
-/* rasm — o'ng tomonda */
 .category-card__img {
     position: absolute;
     inset: 0;
@@ -43,7 +42,6 @@
     transform: scale(1.08);
 }
 
-/* chap tomonda matn o'qilishi uchun yumshoq gradient */
 .category-card::before {
     content: "";
     position: absolute;
@@ -63,7 +61,6 @@
             rgba(2, 10, 43, 0) 65%);
 }
 
-/* matn — chap tomonda, rasm ustida */
 .category-card__body {
     position: relative;
     z-index: 2;
@@ -115,7 +112,6 @@
     transform: translateX(12px);
 }
 
-/* animatsiyalar: faqat from bor, shuning uchun animatsiya ishlamasa ham element ko'rinib turadi */
 @keyframes cardIn {
     from {
         opacity: 0;
@@ -136,14 +132,12 @@
     }
 }
 
-/* planshet */
 @media (max-width: 1100px) {
     .category-card {
         height: 300px;
     }
 }
 
-/* telefon */
 @media (max-width: 768px) {
     .category-section {
         flex-direction: column;

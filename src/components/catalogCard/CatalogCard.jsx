@@ -54,7 +54,7 @@ const CatalogCard = () => {
                         </span>
                     </a>
                 </div>
-               
+
                 {isError && <div className="catalog__error">{t.error}</div>}
 
                 <div className="catalog__grid">

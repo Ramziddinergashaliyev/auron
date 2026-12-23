@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import logo from "../../assets/icons/logo.png";
+import logo from "../../assets/icons/logo.webp";
 import "./header.scss";
 
 const links = [
@@ -8,7 +8,6 @@ const links = [
     { key: "Product", href: "/product" },
     { key: "quality", href: "/quality" },
     { key: "technology", href: "/technology" },
-    // { key: "sustainability", href: "/sustainability" },
     { key: "contact", href: "/contact" },
 ];
 
