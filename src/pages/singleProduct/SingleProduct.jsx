@@ -106,6 +106,7 @@
 
 // export default SingleProduct
 
+
 import React, { useEffect, useState } from 'react'
 import "./singleProduct.scss"
 import { useParams } from 'react-router-dom'
@@ -170,19 +171,23 @@ const SingleProduct = () => {
             <section className="product__top">
                 <div className="product__gallery">
                     <div className="product__volumes">
-                        {data.volumes?.map((volume, index) => (
-                            <button
-                                type="button"
-                                key={volume}
-                                className={index === active ? 'is-active' : ''}
-                                aria-pressed={index === active}
-                                aria-label={volume}
-                                title={volume}
-                                onClick={() => setActive(index)}
-                            >
-                                {data.images?.[index] ? <img src={data.images[index]} alt="" /> : volume}
-                            </button>
-                        ))}
+                        {data.images?.map((image, index) => {
+                            const volume = data.volumes?.[index]
+
+                            return (
+                                <button
+                                    type="button"
+                                    key={image}
+                                    className={index === active ? 'is-active' : ''}
+                                    aria-pressed={index === active}
+                                    aria-label={volume || `${name} ${index + 1}`}
+                                    title={volume}
+                                    onClick={() => setActive(index)}
+                                >
+                                    <img src={image} alt="" />
+                                </button>
+                            )
+                        })}
                     </div>
 
                     <div className="product__stage">
@@ -238,6 +243,7 @@ const SingleProduct = () => {
 
 export default SingleProduct
 
+
 // import React, { useEffect, useState } from 'react'
 // import "./singleProduct.scss"
 // import { useParams } from 'react-router-dom'
@@ -266,8 +272,10 @@ export default SingleProduct
 //     const { id } = useParams()
 //     const { data, isLoading, isError, refetch } = useGetProductByIdQuery(id)
 //     const [active, setActive] = useState(0)
+//     console.log(data);
 
-//     const lang = 'ru' // inglizcha uchun 'en'
+
+//     const lang = 'ru'
 //     const t = TEXT[lang]
 //     const tr = (value) => (value && typeof value === 'object' && !Array.isArray(value) ? value[lang] || value.en : value)
 //     const format = (value) => (value && lang === 'ru' ? value.replaceAll('.', ',') : value)
@@ -286,7 +294,6 @@ export default SingleProduct
 //         )
 //     }
 
-//     // data[key] = ['min – max', sinov usuli]
 //     const specs = SPECS.map((spec) => {
 //         const [range] = [].concat(data[spec.key] ?? [])
 //         const [min, max] = String(range ?? '').split(/\s*[–—]\s*|\s+-\s+/)
@@ -300,9 +307,7 @@ export default SingleProduct
 //     return (
 //         <main className="product container">
 //             <section className="product__top">
-//                 <div className="product__stage">
-//                     <img className="product__image" src={data.images?.[active] || data.images?.[0]} alt={name} />
-
+//                 <div className="product__gallery">
 //                     <div className="product__volumes">
 //                         {data.volumes?.map((volume, index) => (
 //                             <button
@@ -310,12 +315,17 @@ export default SingleProduct
 //                                 key={volume}
 //                                 className={index === active ? 'is-active' : ''}
 //                                 aria-pressed={index === active}
+//                                 aria-label={volume}
+//                                 title={volume}
 //                                 onClick={() => setActive(index)}
 //                             >
-//                                 {data.images?.[index] && <img src={data.images[index]} alt="" />}
-//                                 <span>{volume}</span>
+//                                 {data.images?.[index] ? <img src={data.images[index]} alt="" /> : volume}
 //                             </button>
 //                         ))}
+//                     </div>
+
+//                     <div className="product__stage">
+//                         <img className="product__image" src={data.images?.[active] || data.images?.[0]} alt={name} />
 //                     </div>
 //                 </div>
 
