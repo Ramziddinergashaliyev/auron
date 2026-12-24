@@ -14,7 +14,7 @@ const Home = () => {
         <div>
             <Hero />
             <CategorySection />
-            <FeaturesSection />
+            {/* <FeaturesSection /> */}
             <CatalogCard />
             <OilSelectorSection />
             <TechSection />
