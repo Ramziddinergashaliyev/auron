@@ -63,7 +63,7 @@ const CatalogCard = () => {
                             <div key={i} className="cat-card cat-card--skeleton" />
                         ))}
 
-                    {categories?.slice(0, 5)?.map((cat, i) => {
+                    {categories?.slice(0, 6)?.map((cat, i) => {
                         const title = cat.title?.[LANG] || cat.title?.ru
                         return (
                             <NavLink
