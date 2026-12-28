@@ -51,7 +51,6 @@ const CategorySection = () => {
                             style={{ background: item.lineColor }}
                         />
                         <h3 className="category-card__title">{item.title}</h3>
-                        <span className="category-card__arrow">→</span>
                     </div>
                 </a>
             ))}

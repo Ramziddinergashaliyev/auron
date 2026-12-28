@@ -128,22 +128,28 @@ const Technology = () => {
     return (
         <main className="tech" ref={page} id="technology">
             <section className="tech__hero">
+
                 <img className="tech__hero-img" src={img} alt="" draggable={false} />
                 <div className="tech__hero-shade" />
 
                 <div className="container tech__hero-inner">
+
                     <span className="tech__eyebrow">Technology</span>
+
                     <h1 className="tech__title">
                         <span className="tech__mask">
                             <span>Engineered below</span>
                         </span>
+
                         <span className="tech__mask">
                             <span>
                                 the <em>surface</em>
                             </span>
                         </span>
                     </h1>
+
                 </div>
+
             </section>
 
             <section className="tech__statement">

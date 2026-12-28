@@ -54,12 +54,6 @@ $header-h: 90px;
     background: $white;
     line-height: 1.6;
 
-    *,
-    *::before,
-    *::after {
-        box-sizing: border-box;
-    }
-
     .reveal {
         opacity: 0;
         transform: translateY(28px);
